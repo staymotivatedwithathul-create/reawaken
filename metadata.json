@@ -1,0 +1,6 @@
+{
+  "name": "ReAwaken",
+  "description": "A personal growth and wellness platform for mental health, mindfulness, and coaching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
